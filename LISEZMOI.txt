@@ -1,0 +1,10 @@
+Écran de veille Kryzalid
+========================
+Ouvrir index.html dans un navigateur (Chrome, Edge, Firefox…). Aucun serveur ni connexion requis.
+
+Commandes : clic ou F = plein écran · ↑/↓ = vitesse · +/− = taille · N = nom de la texture · C = tester la fête du coin parfait · H = aide
+
+Ajouter une texture :
+1. Déposer l'image (PNG ou WebP, fond transparent, logo seul recadré) dans le dossier textures/
+2. Ajouter une ligne dans textures.js, par ex. :
+   {"file": "textures/41-neon.png", "name": "Néon"},
