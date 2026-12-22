@@ -7,4 +7,4 @@ Commandes : clic ou F = plein écran · ↑/↓ = vitesse · +/− = taille · N
 Ajouter une texture :
 1. Déposer l'image (PNG ou WebP, fond transparent, logo seul recadré) dans le dossier textures/
 2. Ajouter une ligne dans textures.js, par ex. :
-   {"file": "textures/41-neon.png", "name": "Néon"},
+   {"file": "textures/100-neon.png", "name": "Néon"},
